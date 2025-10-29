@@ -36,8 +36,8 @@ enum Page: String, CaseIterable {
         switch self {
             case .page1: return 0
             case .page2: return 1
-            case .page4: return 2
-            case .page3: return 3
+            case .page3: return 2
+            case .page4: return 3
         }
     }
     
