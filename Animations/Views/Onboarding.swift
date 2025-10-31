@@ -27,9 +27,18 @@ struct Onboarding: View {
                         foregroundColor: .white)
                 )
                 
+                TextContents(size: size)
+                
                 Spacer(minLength: 0)
+                
+                IndicatorView()
+                
+                ContinueButton()
             }
             .frame(maxWidth: .infinity)
+            .overlay(alignment: .top) {
+                HeaderView()
+            }
         }
         .background {
             Rectangle()
